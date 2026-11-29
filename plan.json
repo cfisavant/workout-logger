@@ -1,14 +1,14 @@
 {
- "title": "Legs + Abs",
- "date": "2026-11-29",
+ "title": "Full Body A",
+ "date": "2026-11-30",
  "unit": "lb",
- "notes": "Last split-style legs before full body starts Nov 30. Abs first. Full 3 min rest before each back-off. Main lifts finish RIR1-2.",
+ "notes": "Full body A, day 1. Light legs after Sunday's squats; heavy squat returns next A. Bench right after row. Main lifts finish RIR1-2.",
  "exercises": [
-  {"name": "Hanging Knee Raise", "weight": 0, "sets": 2, "repsBySet": [11, 9], "rest": 60, "last": "10/8", "barbell": false},
-  {"name": "Cable Crunch", "weight": 60, "sets": 3, "repsBySet": [12, 10, 9], "rest": 60, "last": "60: 11/9/8", "barbell": false},
-  {"name": "Back Squat", "weight": 190, "sets": 1, "repsBySet": [10], "rest": 180, "last": "190x9 (RIR3)", "note": "top set", "barbell": true},
-  {"name": "Back-off Squat", "weight": 170, "sets": 2, "repsBySet": [9, 8], "rest": 180, "last": "170: 8/6", "note": "full 3 min rest", "barbell": true},
-  {"name": "Romanian Deadlift", "weight": 155, "sets": 3, "repsBySet": [12, 11, 10], "rest": 120, "last": "155: 10/10/9", "barbell": true},
-  {"name": "DB Split Squat", "weight": 7.5, "sets": 2, "repsBySet": [20, 17], "rest": 90, "last": "7.5s: 20/16", "barbell": false}
+  {"name": "Goblet Squat", "weight": 50, "sets": 2, "repsBySet": [12, 12], "rest": 90, "last": "new", "note": "light, legs recovering from Sunday; RIR3+", "barbell": false},
+  {"name": "One-Arm DB Row", "weight": 50, "sets": 3, "repsBySet": [16, 16, 14], "rest": 90, "last": "50s: 16/15/14", "barbell": false},
+  {"name": "DB Bench Press", "weight": 50, "sets": 3, "repsBySet": [12, 12, 11], "rest": 120, "last": "50s: 12/11/10", "note": "neutral grip; stop if shoulder feels unstable", "barbell": false},
+  {"name": "Pull-ups", "weight": 0, "sets": 3, "repsBySet": [10, 10, 8], "rest": 120, "last": "10/9/8", "barbell": false},
+  {"name": "Face Pull", "weight": 25, "sets": 2, "repsBySet": [15, 13], "rest": 60, "last": "25: 14/10", "note": "drop to 20 if needed; 1-2 sec squeeze", "barbell": false},
+  {"name": "Hammer Curl", "weight": 30, "sets": 2, "repsBySet": [14, 11], "rest": 60, "last": "30s: 14/10", "barbell": false}
  ]
 }

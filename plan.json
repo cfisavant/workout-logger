@@ -1,15 +1,15 @@
 {
- "title": "Full Body B",
- "date": "2026-12-02",
+ "title": "Full Body A",
+ "date": "2026-12-04",
  "unit": "lb",
- "notes": "Full body B. Abs first, then pull before push. If glutes still sore, drop RDL to 135 and split squat to 7.5. Main lifts finish RIR1-2.",
+ "notes": "Full body A. Pull-ups first, then heavy squat (top set + 2 back-offs), then row, bench right after row. If glutes are still sore, keep the squat top set at 190 x 10. Face pull 20 with a 1-2 sec squeeze. Main lifts finish RIR1-2.",
  "exercises": [
-  {"name": "Cable Crunch", "weight": 60, "sets": 3, "repsBySet": [12, 10, 9], "rest": 60, "last": "60: 11/9/9", "barbell": false},
-  {"name": "Pull-ups", "weight": 0, "sets": 3, "repsBySet": [10, 9, 8], "rest": 120, "last": "10/8/7 (after row)", "note": "first lift, fresh", "barbell": false},
-  {"name": "DB Overhead Press", "weight": 35, "sets": 3, "repsBySet": [13, 12, 9], "rest": 120, "last": "35s: 13/11/9", "note": "padded seat, neutral grip", "barbell": false},
-  {"name": "Romanian Deadlift", "weight": 155, "sets": 3, "repsBySet": [12, 10, 10], "rest": 120, "last": "155: 12/8/9", "note": "full 2 min rest", "barbell": true},
-  {"name": "DB Split Squat", "weight": 10, "sets": 2, "repsBySet": [20, 19], "rest": 90, "last": "10s: 20/18", "barbell": false},
-  {"name": "Triceps Pushdown", "weight": 35, "sets": 2, "repsBySet": [14, 12], "rest": 60, "last": "35: 14/11", "barbell": false},
-  {"name": "Single-Leg DB Calf Raise", "weight": 30, "sets": 2, "repsBySet": [15, 15], "rest": 60, "last": "new", "note": "start 30, adjust to RIR2-3 on set 1; full stretch, 1 sec pause at top", "barbell": false}
+  {"name": "Pull-ups", "weight": 0, "sets": 3, "repsBySet": [10, 10, 9], "rest": 120, "last": "10/9/9 (first, fresh)", "note": "first lift, fresh", "barbell": false},
+  {"name": "Back Squat", "weight": 195, "sets": 1, "repsBySet": [8], "rest": 180, "last": "190x10 (RIR2)", "note": "heavy top set", "barbell": true},
+  {"name": "Back-off Squat", "weight": 175, "sets": 2, "repsBySet": [9, 8], "rest": 180, "last": "170: 9/9", "note": "full 3 min rest", "barbell": true},
+  {"name": "One-Arm DB Row", "weight": 50, "sets": 3, "repsBySet": [17, 17, 15], "rest": 90, "last": "50s: 17/16/15", "barbell": false},
+  {"name": "DB Bench Press", "weight": 50, "sets": 3, "repsBySet": [15, 13, 13], "rest": 120, "last": "50s: 15/12/12", "note": "neutral grip; right after row; stop if shoulder feels unstable", "barbell": false},
+  {"name": "Face Pull", "weight": 20, "sets": 2, "repsBySet": [15, 13], "rest": 60, "last": "22.5x12 / 20x11", "note": "1-2 sec squeeze", "barbell": false},
+  {"name": "Hammer Curl", "weight": 30, "sets": 2, "repsBySet": [13, 12], "rest": 60, "last": "30s: 12/11", "barbell": false}
  ]
 }

@@ -51,8 +51,8 @@
           "name": "Gentle sleeper stretch",
           "sets": 2,
           "holdSec": 30,
-          "side": "right",
-          "howto": "Lie on your right side with the right elbow out in front at shoulder height, bent about 90 degrees. Use your other hand to ease the right forearm toward the floor until a mild stretch, and hold. Stop if anything pinches or the shoulder feels loose; keep this gentle."
+          "howto": "Lie on one side with the bottom elbow out in front at shoulder height, bent about 90 degrees. Use your other hand to ease that forearm toward the floor until a mild stretch, and hold. Do both sides; be extra gentle on the right. Stop if anything pinches or the shoulder feels loose.",
+          "perSide": true
         }
       ]
     },
@@ -89,10 +89,17 @@
     },
     {
       "id": "lying-rotation",
-      "name": "Lying rotation",
+      "name": "Lying rotation (fall back)",
       "unit": "in",
       "howto": "Lie on your back, elbow out at shoulder height and bent 90 degrees, fingers starting toward the ceiling. Let the forearm fall back toward the floor by your ear and measure inches from the knuckles to the floor. Don't force it; a smaller number means the hand is closer to the floor.",
       "gapHelp": "A negative gap means the right knuckles are closer to the floor than the left."
+    },
+    {
+      "id": "lying-rotation-forward",
+      "name": "Lying rotation (fall forward)",
+      "unit": "in",
+      "howto": "Same start: lie on your back, elbow out at shoulder height and bent 90 degrees, fingers toward the ceiling. Keep the shoulder blade flat on the floor and let the forearm fall forward toward your hips. Measure inches from the knuckles to the floor. Don't force it or let the front of the shoulder roll up; a smaller number means the hand is closer to the floor.",
+      "gapHelp": "A positive gap means the right knuckles stayed farther from the floor than the left."
     }
   ]
 }

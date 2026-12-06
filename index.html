@@ -22,6 +22,18 @@ textarea{width:100%;height:260px;font-size:16px;background:#0b0d10;color:#fff;bo
 .plates{width:100%;font-size:17px;color:#7fd}.plates b{color:#9ab;font-weight:400}.done-btn{width:100%}
 #reload{float:right;margin-top:12px;min-height:40px;padding:6px 12px;font-size:15px}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.tabs{display:flex;gap:8px;margin:12px 0 4px}.tabs button{flex:1}.tabs button.off{background:#2a3038}
+.howto{color:#d5dde6;font-size:17px;line-height:1.4;margin:8px 0;white-space:pre-wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.chips button{min-width:88px}
+.side{color:#9ab;font-size:16px;margin-top:10px}
+.gap{font-size:22px;color:#7fd;margin-top:6px}
+.chart{width:100%;height:auto;display:block;margin-top:8px}
+.mrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px;font-size:17px}
+input.wide{width:120px}input.date{width:11.5em;max-width:100%;font-size:18px;color-scheme:dark}
+#toast{position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));background:#1f9d55;color:#fff;padding:14px 16px;border-radius:12px;text-align:center;font-weight:700;z-index:8;display:none}
+a{color:#7fd}
+h2.block{font-size:22px;margin:18px 0 4px}
+.past{color:#d5dde6;font-size:16px;line-height:1.35;margin:8px 0}
 </style></head><body>
 <!-- PLAN: page loads plan.json by default (or ?plan=other.json). This embedded block is only a fallback if the fetch fails. -->
 <script type="application/json" id="plan">
@@ -39,11 +51,118 @@ textarea{width:100%;height:260px;font-size:16px;background:#0b0d10;color:#fff;bo
   ]
 }
 </script>
+<!-- SHOULDER: page loads shoulder.json (Hans edits that file). This block is only a fallback if the fetch fails. -->
+<script type="application/json" id="shoulder">
+{
+  "title": "Right Shoulder Mobility",
+  "rules": [
+    "No weights.",
+    "Move slowly.",
+    "Stop short of any pinch or loose, unstable feeling."
+  ],
+  "retestDays": 14,
+  "sections": [
+    {
+      "id": "daily",
+      "title": "Daily",
+      "detail": "About 8 min. Both sides, with extra attention to the right.",
+      "exercises": [
+        {
+          "id": "wall-slides",
+          "name": "Wall slides with lift-off",
+          "sets": 2,
+          "reps": 10,
+          "focus": "Serratus",
+          "howto": "Stand with your back on a wall, feet a short step forward, elbows bent and forearms on the wall. Slide both arms up, lift your hands a few inches off the wall at the top, then slide back down. Keep your ribs down and reach long for the serratus; don't shrug or arch your low back to get higher."
+        },
+        {
+          "id": "open-book",
+          "name": "Open book",
+          "sets": 2,
+          "reps": 8,
+          "perSide": true,
+          "focus": "Upper-back rotation",
+          "howto": "Lie on your side with knees bent and stacked, arms straight forward and palms together. Sweep the top arm open in a slow arc until it rests toward the floor behind you, then bring it back. Keep the knees together so the twist stays in the upper back, and don't pull the shoulder down to the floor."
+        },
+        {
+          "id": "doorway-pec",
+          "name": "Doorway pec stretch",
+          "sets": 2,
+          "holdSec": 30,
+          "perSide": true,
+          "howto": "Rest your forearm on a door frame with the elbow at shoulder height or just below it. Lean through gently until you feel a mild chest stretch, and hold. Don't hang your weight on the arm, and don't raise the elbow above the shoulder."
+        },
+        {
+          "id": "prone-ir-liftoff",
+          "name": "Prone internal-rotation lift-off",
+          "sets": 2,
+          "reps": 6,
+          "holdSec": 5,
+          "perSide": true,
+          "howto": "Lie face down and place the back of one hand on your lower back, palm up. Draw that shoulder blade slightly down, lift the hand off your back, and hold about 5 seconds. Keep the neck still and don't hike the shoulder; stop if the front of the shoulder pinches."
+        },
+        {
+          "id": "sleeper-right",
+          "name": "Gentle sleeper stretch",
+          "sets": 2,
+          "holdSec": 30,
+          "side": "right",
+          "howto": "Lie on your right side with the right elbow out in front at shoulder height, bent about 90 degrees. Use your other hand to ease the right forearm toward the floor until a mild stretch, and hold. Stop if anything pinches or the shoulder feels loose; keep this gentle."
+        }
+      ]
+    },
+    {
+      "id": "upper",
+      "title": "Upper-body days only",
+      "detail": "Add this on upper-body days.",
+      "exercises": [
+        {
+          "id": "handstand-hold",
+          "name": "Wall-facing handstand hold",
+          "sets": 3,
+          "holdSec": 20,
+          "focus": "Comfort height",
+          "howto": "Face a wall and walk your feet up only to a height that feels steady. Hold there and push the floor away so the shoulders stay active. Come down if a shoulder pinches or feels unstable, and don't add any weight."
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "reach-up-back",
+      "name": "Reach up the back",
+      "unit": "in",
+      "howto": "Stand tall and slide one thumb up your spine, like tucking in a shirt, without shrugging. Measure inches from the top of your waistband to the thumb tip, using the same landmark on both sides. A higher number means the thumb reached higher.",
+      "gapHelp": "A negative gap means the right thumb stayed lower than the left."
+    },
+    {
+      "id": "reach-behind-neck",
+      "name": "Reach behind the neck",
+      "unit": "in",
+      "howto": "Reach one hand behind your neck and down the upper back. Measure inches from the bony bump at the base of your neck to the longest fingertip. A higher number means the fingers reached farther down.",
+      "gapHelp": "A negative gap means the right fingertips stayed higher than the left."
+    },
+    {
+      "id": "lying-rotation",
+      "name": "Lying rotation",
+      "unit": "in",
+      "howto": "Lie on your back, elbow out at shoulder height and bent 90 degrees, fingers starting toward the ceiling. Let the forearm fall back toward the floor by your ear and measure inches from the knuckles to the floor. Don't force it; a smaller number means the hand is closer to the floor.",
+      "gapHelp": "A negative gap means the right knuckles are closer to the floor than the left."
+    }
+  ]
+}
+</script>
+<div class="tabs" role="tablist">
+<button id="tabW" role="tab" aria-selected="true" onclick="setTab('workout')">Workout</button>
+<button id="tabS" role="tab" aria-selected="false" class="off" onclick="setTab('shoulder')">Shoulder</button>
+</div>
 <div id="app"></div>
 <div id="timer"><button class="sec" onclick="adj(-15)">−15</button><div id="tv">0:00</div><button class="sec" onclick="adj(15)">+15</button><button class="sec" onclick="stopT()">Skip</button></div>
 <div id="flash" onclick="clearFlash()">REST OVER<br>tap</div>
+<div id="toast" role="status"></div>
 <script>
 let rirSel={}; let plan, S, key, tEnd=0, tInt=null, ac=null, wl=null;
+let tab='workout', shoulder=null, shState={days:{},measures:{}}, toastT=null;
 const $=id=>document.getElementById(id);
 const fmtW=w=>w?w:'BW';
 const PL=[45,35,25,10,5,2.5,1.25];
@@ -63,15 +182,17 @@ async function load(){
   S=JSON.parse(localStorage.getItem(key)||'null')||{log:plan.exercises.map(()=>[]),finished:false};
   while(S.log.length<plan.exercises.length)S.log.push([]);
   if(S.tEnd&&S.tEnd>Date.now()){tEnd=S.tEnd;runT();}
-  render();
+  if(tab==='workout') render();
 }
 const anyLogged=()=>S&&S.log.some(L=>L.length);
 async function reloadPlan(){if(anyLogged()&&!S.finished&&!confirm('A workout is in progress. Load latest plan? (logged sets are kept)'))return;await load();}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&plan&&!anyLogged()&&!S.finished)load();});
 function save(){S.tEnd=tEnd;localStorage.setItem(key,JSON.stringify(S));}
 function render(){
+  if(!plan||!S) return;
+  syncTabs();
   let h=`<button id="reload" class="sec" onclick="reloadPlan()">↻ Load latest workout</button><h1>${plan.title}</h1><div class="sub">${plan.date||''} ${plan.notes?'· '+plan.notes:''}</div>`;
-  if(S.finished){h+=`<h2>Log</h2><textarea id="out" readonly>${logText()}</textarea><div class="row"><button class="ok" onclick="copyLog()">Copy log</button><button class="sec" onclick="S.finished=false;save();render()">Back</button><button class="sec" onclick="resetAll()">Reset</button></div>`;$('app').innerHTML=h;return;}
+  if(S.finished){h+=`<h2>Log</h2><textarea id="out" readonly>${logText()}</textarea><div class="row"><button class="ok" onclick="copyLog()">Copy log</button><button onclick="shareLog()">Share to Hans</button><button class="sec" onclick="S.finished=false;save();render()">Back</button><button class="sec" onclick="resetAll()">Reset</button></div>`;$('app').innerHTML=h;return;}
   plan.exercises.forEach((e,i)=>{
     const L=S.log[i], done=L.length>=nSets(e), u=isSec(e)?' sec':'';
     h+=`<div class="ex ${done?'done':''}"><h2>${e.name}</h2><div class="tgt">${tgtText(e)} · rest ${e.rest||90}s</div>`;
@@ -122,5 +243,341 @@ function logText(){let t=`${plan.title} – ${plan.date||new Date().toISOString(
 function finish(){stopT();S.finished=true;save();render();}
 async function copyLog(){const t=logText();try{await navigator.clipboard.writeText(t);}catch(e){const a=$('out');a.select();document.execCommand('copy');}alert('Copied – paste to Hans');}
 function resetAll(){if(confirm('Clear this workout log?')){localStorage.removeItem(key);stopT();load();}}
+
+function syncTabs(){
+  const w=$('tabW'), s=$('tabS'); if(!w||!s) return;
+  const onW=tab!=='shoulder';
+  w.className=onW?'':'off'; s.className=onW?'off':'';
+  w.setAttribute('aria-selected', onW?'true':'false');
+  s.setAttribute('aria-selected', onW?'false':'true');
+}
+function setTab(next){
+  tab=next==='shoulder'?'shoulder':'workout';
+  try{localStorage.setItem('wl:tab', tab);}catch(e){}
+  if(tab==='workout') render(); else renderShoulder(false);
+  scrollTo(0,0);
+}
+function showToast(msg){
+  const el=$('toast'); if(!el) return;
+  const timer=$('timer');
+  const up=timer && timer.style.display==='flex';
+  el.style.bottom=up?'calc(96px + env(safe-area-inset-bottom))':'calc(16px + env(safe-area-inset-bottom))';
+  el.textContent=msg; el.style.display='block';
+  clearTimeout(toastT); toastT=setTimeout(()=>{el.style.display='none';},4000);
+}
+async function copyText(text){
+  try{await navigator.clipboard.writeText(text); return true;}catch(e){}
+  try{
+    const ta=document.createElement('textarea');
+    ta.value=text; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.left='0'; ta.style.top='0'; ta.style.fontSize='16px';
+    document.body.appendChild(ta); ta.focus(); ta.select(); ta.setSelectionRange(0,text.length);
+    const ok=document.execCommand('copy'); ta.remove(); return !!ok;
+  }catch(e){return false;}
+}
+async function shareText(text){
+  if(typeof navigator.share==='function'){
+    try{await navigator.share({text}); return;}
+    catch(e){if(e && (e.name==='AbortError' || /abort|cancel/i.test(String(e.message||'')))) return;}
+  }
+  showToast(await copyText(text)?'Copied – paste to Hans':'Could not share or copy');
+}
+function shareLog(){shareText(logText());}
+
+const SH_KEY='wl:shoulder';
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function domId(s){return String(s==null?'':s).replace(/[^A-Za-z0-9_-]/g,'');}
+function localISO(d){d=d||new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function addDays(iso,n){const [y,m,da]=iso.split('-').map(Number); const dt=new Date(y,m-1,da); dt.setDate(dt.getDate()+n); return localISO(dt);}
+function round2(n){return Math.round(Number(n)*100)/100;}
+function fmtNum(n){const v=round2(n); return isFinite(v)?String(v):'';}
+function fmtGap(n){const v=round2(n); if(!isFinite(v)) return ''; return v>0?'+'+v:String(v);}
+function readShoulderState(){
+  try{
+    const o=JSON.parse(localStorage.getItem(SH_KEY)||'null');
+    if(!o||typeof o!=='object') return {days:{},measures:{}};
+    if(!o.days||typeof o.days!=='object') o.days={};
+    if(!o.measures||typeof o.measures!=='object') o.measures={};
+    return o;
+  }catch(e){return {days:{},measures:{}};}
+}
+function saveShoulder(){try{localStorage.setItem(SH_KEY, JSON.stringify(shState));}catch(e){showToast('Could not save on this phone');}}
+function nMob(ex){const n=parseInt(ex.sets,10); return n>0?n:1;}
+function sideList(ex){if(ex.perSide) return ['R','L']; if(ex.side==='right') return ['R']; if(ex.side==='left') return ['L']; return [''];}
+function sideName(s){return s==='R'?'Right':s==='L'?'Left':'';}
+function exKey(ex,ei){return ex.id||('ex'+ei);}
+function arrCopy(a){return Array.isArray(a)?a.slice():[];}
+function recOf(ex, rec){
+  if(sideList(ex)[0]==='') return arrCopy(rec);
+  const src=(rec && typeof rec==='object' && !Array.isArray(rec))?rec:{};
+  return {R:arrCopy(src.R), L:arrCopy(src.L)};
+}
+function isSetOn(ex, rec, side, k){const r=recOf(ex, rec); const arr=side?r[side]:r; return !!(arr && arr[k]);}
+function exerciseDone(ex, rec){
+  const n=nMob(ex);
+  return sideList(ex).every(side=>{for(let k=0;k<n;k++) if(!isSetOn(ex, rec, side, k)) return false; return true;});
+}
+function countOn(arr,n){let c=0; for(let k=0;k<n;k++) if(arr&&arr[k]) c++; return c;}
+function statusText(ex, rec){
+  const n=nMob(ex), r=recOf(ex, rec);
+  if(sideList(ex)[0]==='') return countOn(r,n)+'/'+n;
+  return sideList(ex).map(s=>s+' '+countOn(r[s],n)+'/'+n).join(', ');
+}
+function doseText(ex){
+  let t=nMob(ex)+' x ';
+  if(ex.reps && ex.holdSec) t+=ex.reps+', hold '+ex.holdSec+' sec';
+  else if(ex.holdSec) t+=ex.holdSec+' sec';
+  else t+=(ex.reps!=null?ex.reps:'');
+  if(ex.perSide) t+=' each side';
+  else if(ex.side==='right') t+=' · right side';
+  else if(ex.side==='left') t+=' · left side';
+  if(ex.focus) t+=' · '+ex.focus;
+  return t;
+}
+function sectionProgress(section, day){
+  let done=0, total=0;
+  (section.exercises||[]).forEach((ex,ei)=>{
+    const n=nMob(ex), r=recOf(ex, day[exKey(ex,ei)]);
+    sideList(ex).forEach(side=>{ total+=n; done+=countOn(side?r[side]:r, n); });
+  });
+  return done+'/'+total+' sets today';
+}
+function pruneStoredDay(date){
+  const day=shState.days[date]; if(!day) return;
+  Object.keys(day).forEach(id=>{
+    const rec=day[id];
+    const any=Array.isArray(rec)?rec.some(Boolean):!!(rec&&['R','L'].some(s=>Array.isArray(rec[s])&&rec[s].some(Boolean)));
+    if(!any) delete day[id];
+  });
+  if(!Object.keys(day).length) delete shState.days[date];
+}
+function toggleSet(si, ei, k, side){
+  const sec=shoulder.sections[si], ex=sec.exercises[ei], id=exKey(ex,ei);
+  const date=localISO();
+  if(!shState.days[date]) shState.days[date]={};
+  const sided=sideList(ex)[0]!=='';
+  const rec=recOf(ex, shState.days[date][id]);
+  if(sided) rec[side][k]=!rec[side][k]; else rec[k]=!rec[k];
+  shState.days[date][id]=rec;
+  pruneStoredDay(date);
+  saveShoulder();
+  const now=(shState.days[date]||{})[id];
+  const on=isSetOn(ex, now, side, k);
+  const btn=$('set-'+si+'-'+ei+'-'+(side||'B')+'-'+k);
+  if(btn){btn.className=on?'ok':'sec'; btn.textContent='Set '+(k+1)+(on?' ✓':'');}
+  const card=$('card-'+si+'-'+ei);
+  if(card) card.className='ex'+(exerciseDone(ex, now)?' done':'');
+  const prog=$('prog-'+si);
+  if(prog) prog.textContent=sectionProgress(sec, shState.days[date]||{});
+}
+function safeLink(u){
+  if(!u) return '';
+  try{const x=new URL(u, location.origin); if(x.protocol==='http:'||x.protocol==='https:') return x.href;}catch(e){}
+  return '';
+}
+function captureDrafts(){
+  const d={}; document.querySelectorAll('[data-draft]').forEach(el=>{d[el.id]=el.value;}); return d;
+}
+function restoreDrafts(d){if(!d) return; Object.keys(d).forEach(id=>{const el=$(id); if(el) el.value=d[id];});}
+function gapChart(rows){
+  const w=340,h=148,padL=36,padR=10,padT=18,padB=28;
+  const pts=(rows||[]).filter(r=>r&&/^\d{4}-\d{2}-\d{2}$/.test(r.date)&&isFinite(+r.right)&&isFinite(+r.left)).map(r=>({date:r.date, gap:round2(r.right-r.left)}));
+  if(!pts.length) return '<div class="last">Log a measurement to see the right-minus-left gap.</div>';
+  let lo=Math.min(0,...pts.map(p=>p.gap)), hi=Math.max(0,...pts.map(p=>p.gap));
+  if(hi-lo<0.5){lo-=0.5; hi+=0.5;}
+  const iW=w-padL-padR, iH=h-padT-padB;
+  const x=i=>pts.length===1?padL+iW/2:padL+i*iW/(pts.length-1);
+  const y=g=>padT+(hi-g)/(hi-lo)*iH;
+  const zy=y(0);
+  const latest=pts[pts.length-1];
+  let svg=`<svg class="chart" viewBox="0 0 ${w} ${h}" role="img" aria-label="Right minus left gap, latest ${fmtGap(latest.gap)} inches on ${latest.date}">`;
+  svg+=`<line x1="${padL}" y1="${zy.toFixed(1)}" x2="${w-padR}" y2="${zy.toFixed(1)}" stroke="#345" stroke-dasharray="4 3"/>`;
+  svg+=`<text x="2" y="${(zy+4).toFixed(1)}" fill="#9ab" font-size="11" font-family="-apple-system,system-ui,sans-serif">0</text>`;
+  if(hi>0.05) svg+=`<text x="2" y="${padT+4}" fill="#9ab" font-size="11" font-family="-apple-system,system-ui,sans-serif">${fmtNum(hi)}</text>`;
+  if(lo<-0.05) svg+=`<text x="2" y="${(h-padB)}" fill="#9ab" font-size="11" font-family="-apple-system,system-ui,sans-serif">${fmtNum(lo)}</text>`;
+  if(pts.length>1){
+    const d=pts.map((p,i)=>`${i?'L':'M'}${x(i).toFixed(1)} ${y(p.gap).toFixed(1)}`).join(' ');
+    svg+=`<path d="${d}" fill="none" stroke="#7fd" stroke-width="2.5" stroke-linejoin="round"/>`;
+  }
+  pts.forEach((p,i)=>{
+    const cx=x(i), cy=y(p.gap);
+    svg+=`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="4.5" fill="#7fd"/>`;
+    if(pts.length<=10){
+      let ly=cy-8; if(ly<14) ly=cy+14;
+      svg+=`<text x="${cx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" fill="#eef" font-size="11" font-family="-apple-system,system-ui,sans-serif">${fmtGap(p.gap)}</text>`;
+    }
+  });
+  svg+=`<text x="${x(0).toFixed(1)}" y="${h-8}" text-anchor="${pts.length===1?'middle':'start'}" fill="#9ab" font-size="11" font-family="-apple-system,system-ui,sans-serif">${pts[0].date.slice(5)}</text>`;
+  if(pts.length>1) svg+=`<text x="${x(pts.length-1).toFixed(1)}" y="${h-8}" text-anchor="end" fill="#9ab" font-size="11" font-family="-apple-system,system-ui,sans-serif">${pts[pts.length-1].date.slice(5)}</text>`;
+  svg+='</svg>';
+  return svg+'<div class="last">Dashed line is a gap of 0. A point above it means the right number is higher.</div>';
+}
+function retestBanner(){
+  const tests=shoulder.tests||[], days=shoulder.retestDays||14, today=localISO();
+  if(!tests.length) return '';
+  const due=[], missing=[], upcoming=[];
+  tests.forEach(t=>{
+    const rows=shState.measures[t.id]||[];
+    if(!rows.length){missing.push(t.name); return;}
+    const last=rows.map(r=>r.date).sort().pop();
+    const next=addDays(last, days);
+    if(next<=today) due.push(t.name); else upcoming.push(next);
+  });
+  if(missing.length===tests.length) return `<div class="note">No measurements yet. Record all three, then every ${days} days.</div>`;
+  let h='';
+  if(due.length) h+=`<div class="note">Retest due: ${esc(due.join(', '))}</div>`;
+  if(missing.length) h+=`<div class="note">Still need a first measure: ${esc(missing.join(', '))}</div>`;
+  if(!due.length && !missing.length && upcoming.length) h+=`<div class="sub">Next retest ${upcoming.slice().sort()[0]}</div>`;
+  return h;
+}
+function renderShoulder(keep){
+  syncTabs();
+  const y=keep?scrollY:0;
+  const drafts=keep?captureDrafts():null;
+  if(!shoulder){
+    $('app').innerHTML='<h1>Shoulder</h1><div class="note">Could not load shoulder.json</div><div class="row"><button onclick="reloadShoulder()">Retry</button></div>';
+    scrollTo(0,0); return;
+  }
+  const today=localISO();
+  const day=shState.days[today]||{};
+  let h=`<h1>${esc(shoulder.title||'Shoulder')}</h1>`;
+  if(shoulder.rules&&shoulder.rules.length) h+=`<div class="note">${shoulder.rules.map(esc).join(' ')}</div>`;
+  h+=`<div class="last">Tap a set when you finish it. Tap again to undo. Saved on this phone.</div>`;
+  h+=`<div class="row"><button onclick="shareShoulder()">Share to Hans</button><button class="sec" onclick="reloadShoulder()">↻ Load latest routine</button></div>`;
+  (shoulder.sections||[]).forEach((sec,si)=>{
+    h+=`<h2 class="block">${esc(sec.title||'Routine')}</h2>`;
+    if(sec.detail) h+=`<div class="sub">${esc(sec.detail)}</div>`;
+    h+=`<div class="last" id="prog-${si}">${sectionProgress(sec, day)}</div>`;
+    (sec.exercises||[]).forEach((ex,ei)=>{
+      const id=exKey(ex,ei), rec=day[id], done=exerciseDone(ex, rec);
+      h+=`<div class="ex${done?' done':''}" id="card-${si}-${ei}"><h2>${esc(ex.name)}</h2><div class="tgt">${esc(doseText(ex))}</div>`;
+      if(ex.howto) h+=`<div class="howto">${esc(ex.howto)}</div>`;
+      const href=safeLink(ex.link);
+      if(href) h+=`<div class="last"><a href="${esc(href)}" target="_blank" rel="noopener noreferrer">Reference</a></div>`;
+      sideList(ex).forEach(side=>{
+        if(side) h+=`<div class="side">${sideName(side)}</div>`;
+        h+=`<div class="chips">`;
+        for(let k=0;k<nMob(ex);k++){
+          const on=isSetOn(ex, rec, side, k);
+          h+=`<button class="${on?'ok':'sec'}" id="set-${si}-${ei}-${side||'B'}-${k}" onclick="toggleSet(${si},${ei},${k},${side?("'"+side+"'"):'null'})">Set ${k+1}${on?' ✓':''}</button>`;
+        }
+        h+=`</div>`;
+      });
+      h+=`</div>`;
+    });
+  });
+  const dates=Object.keys(shState.days).filter(d=>d!==today).sort().reverse();
+  h+=`<div class="ex"><h2>History</h2>`;
+  if(!dates.length) h+=`<div class="last">Past days show up here after you log them. They stay on this phone.</div>`;
+  else dates.slice(0,21).forEach(d=>{
+    const parts=[];
+    (shoulder.sections||[]).forEach(sec=>(sec.exercises||[]).forEach((ex,ei)=>{
+      const rec=shState.days[d][exKey(ex,ei)];
+      if(rec) parts.push(ex.name+' '+statusText(ex, rec));
+    }));
+    h+=`<div class="past"><b>${esc(d)}</b><br>${esc(parts.join(' · '))}</div>`;
+  });
+  h+=`</div>`;
+  h+=`<h2 class="block">Right vs left</h2><div class="sub">Three tests, about every ${shoulder.retestDays||14} days. Enter inches.</div>${retestBanner()}`;
+  (shoulder.tests||[]).forEach((test,ti)=>{
+    const id=test.id, rows=(shState.measures[id]||[]).map((r,i)=>({date:r.date,right:r.right,left:r.left,i}));
+    rows.sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.i-b.i);
+    const last=rows.length?rows[rows.length-1]:null;
+    const days=shoulder.retestDays||14;
+    h+=`<div class="ex"><h2>${esc(test.name)}</h2>`;
+    if(test.howto) h+=`<div class="howto">${esc(test.howto)}</div>`;
+    h+=`<div class="last">Gap = right − left (${esc(test.unit||'in')}).</div>`;
+    if(test.gapHelp) h+=`<div class="last">${esc(test.gapHelp)}</div>`;
+    if(last){
+      const next=addDays(last.date, days), due=next<=today;
+      h+=`<div class="gap">Gap ${fmtGap(last.right-last.left)} ${esc(test.unit||'in')}</div>`;
+      h+=`<div class="last">Latest ${esc(last.date)} · R ${fmtNum(last.right)} · L ${fmtNum(last.left)}</div>`;
+      h+=`<div class="${due?'note':'last'}">${due?'Retest due now (was due '+esc(next)+')':'Next retest '+esc(next)}</div>`;
+    }else h+=`<div class="note">No measurement yet</div>`;
+    h+=gapChart(rows);
+    rows.slice().reverse().forEach(r=>{
+      h+=`<div class="mrow">${esc(r.date)} · R ${fmtNum(r.right)} · L ${fmtNum(r.left)} · gap ${fmtGap(r.right-r.left)} <button class="sec" style="min-height:40px;padding:6px 10px;font-size:15px" onclick="deleteMeasure(${ti},${r.i})">delete</button></div>`;
+    });
+    const fid=domId(id);
+    h+=`<div class="set"><input class="date" id="md-${fid}" data-draft type="date" value="${today}" aria-label="Date for ${esc(test.name)}"></div>`;
+    h+=`<div class="set"><span class="lbl">Right</span><input class="wide" id="mr-${fid}" data-draft type="number" inputmode="decimal" step="any" placeholder="in" aria-label="Right inches"></div>`;
+    h+=`<div class="set"><span class="lbl">Left</span><input class="wide" id="ml-${fid}" data-draft type="number" inputmode="decimal" step="any" placeholder="in" aria-label="Left inches"></div>`;
+    h+=`<button class="ok done-btn" onclick="saveMeasure(${ti})">Save entry</button></div>`;
+  });
+  $('app').innerHTML=h;
+  restoreDrafts(drafts);
+  scrollTo(0,y);
+}
+function saveMeasure(ti){
+  const test=shoulder.tests[ti], fid=domId(test.id);
+  const dateEl=$('md-'+fid), rEl=$('mr-'+fid), lEl=$('ml-'+fid);
+  const date=((dateEl&&dateEl.value)||'').trim()||localISO();
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(date)){showToast('Enter a date'); return;}
+  const right=parseFloat(rEl&&rEl.value), left=parseFloat(lEl&&lEl.value);
+  if(!isFinite(right)||!isFinite(left)){showToast('Enter right and left inches'); return;}
+  if(right<0||left<0){showToast('Inches cannot be negative'); return;}
+  if(!shState.measures[test.id]) shState.measures[test.id]=[];
+  shState.measures[test.id].push({date, right:round2(right), left:round2(left)});
+  saveShoulder();
+  renderShoulder(true);
+  const a=$('mr-'+fid), b=$('ml-'+fid); if(a) a.value=''; if(b) b.value='';
+  showToast('Measurement saved');
+}
+function deleteMeasure(ti, i){
+  const test=shoulder.tests[ti];
+  if(!confirm('Delete this measurement?')) return;
+  const list=shState.measures[test.id]||[];
+  list.splice(i,1);
+  if(!list.length) delete shState.measures[test.id];
+  saveShoulder();
+  renderShoulder(true);
+}
+function shoulderText(){
+  if(!shoulder) return 'Shoulder routine not loaded';
+  const today=localISO(), day=shState.days[today]||{};
+  let t=(shoulder.title||'Shoulder')+' – '+today+'\n';
+  (shoulder.sections||[]).forEach(sec=>{
+    t+='\n'+(sec.title||'Routine')+'\n';
+    (sec.exercises||[]).forEach((ex,ei)=>{t+=ex.name+': '+statusText(ex, day[exKey(ex,ei)])+'\n';});
+  });
+  t+='\nMeasurements (inches, gap = right − left)\n';
+  const tests=shoulder.tests||[];
+  if(!tests.length) t+='None\n';
+  tests.forEach(test=>{
+    const rows=(shState.measures[test.id]||[]).slice().sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
+    if(!rows.length){t+=test.name+': no entries\n'; return;}
+    rows.forEach(r=>{t+=test.name+': '+r.date+' R '+fmtNum(r.right)+' L '+fmtNum(r.left)+' (gap '+fmtGap(r.right-r.left)+')\n';});
+    const next=addDays(rows[rows.length-1].date, shoulder.retestDays||14);
+    t+='Next retest for '+test.name+': '+next+(next<=today?' (due)':'')+'\n';
+  });
+  return t.trim();
+}
+function shareShoulder(){shareText(shoulderText());}
+async function fetchShoulder(){
+  const r=await fetch('shoulder.json?v='+Date.now(),{cache:'no-store'});
+  if(!r.ok) throw 0;
+  const j=await r.json();
+  if(!j||!Array.isArray(j.sections)) throw 0;
+  return j;
+}
+function fallbackShoulder(){
+  try{const j=JSON.parse($('shoulder').textContent); if(j&&Array.isArray(j.sections)) return j;}catch(e){}
+  return null;
+}
+async function loadShoulder(){
+  try{shoulder=await fetchShoulder();}
+  catch(e){if(!shoulder) shoulder=fallbackShoulder();}
+  if(tab==='shoulder') renderShoulder(true);
+}
+async function reloadShoulder(){
+  try{shoulder=await fetchShoulder(); showToast('Routine updated');}
+  catch(e){if(!shoulder) shoulder=fallbackShoulder(); showToast(shoulder?'Could not refresh — showing saved routine':'Could not load shoulder.json');}
+  if(tab==='shoulder') renderShoulder(true);
+}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible' && tab==='shoulder') loadShoulder();});
+try{const saved=localStorage.getItem('wl:tab'); if(saved==='shoulder'||saved==='workout') tab=saved;}catch(e){}
+shState=readShoulderState();
+syncTabs();
 load();
+loadShoulder();
 </script></body></html>

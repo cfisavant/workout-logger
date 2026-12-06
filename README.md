@@ -27,3 +27,51 @@ Plate calculator: barbell lifts show plates **per side** under the weight (45 lb
 Optional exercise field `"barbell": true` forces the calculator on (`"barbell": false` forces it off). Without the field, names containing squat/bench/deadlift/RDL/barbell/OHP/good morning/hip thrust are treated as barbell, except dumbbell/DB/cable/machine/Smith/split squat/goblet/BW/kettlebell.
 When the last set of an exercise is completed, the page scrolls the next unfinished exercise to the middle of the screen; undo scrolls back to that exercise.
 "↻ Load latest workout" (top right) re-fetches plan.json bypassing caches — use it in the home-screen app where pull-to-refresh doesn't work. Logs for other sessions stay saved (stored per title+date). The plan also auto-refreshes when the app returns to the foreground, but only before any set is logged.
+
+Workout and Shoulder are tabs on the same page. Workout logs are unchanged (`localStorage` key `wl:<title>:<date>`). Shoulder checks and measurements use a separate key, `wl:shoulder`, so editing either file does not clear the other.
+
+**Share to Hans** (workout log, after Finish, and on the Shoulder tab) sends the same text as Copy log — or the shoulder text below — through the iPhone share sheet (`navigator.share`). If that isn't available, it copies the text and shows "Copied – paste to Hans". Copy log is unchanged. Cancelling the share sheet does not copy.
+
+Shoulder share text:
+```
+Right Shoulder Mobility – 2026-12-06
+
+Daily
+Wall slides with lift-off: 2/2
+Open book: R 2/2, L 1/2
+
+Measurements (inches, gap = right − left)
+Reach up the back: 2026-12-06 R 8 L 10 (gap -2)
+Next retest for Reach up the back: 2026-12-20
+```
+Set status is `done/planned`. `R` / `L` appear when the exercise is tracked per side. Gap is right minus left.
+
+## shoulder.json (Hans)
+`index.html` loads `shoulder.json` the same way it loads `plan.json` (cache-busted). The embedded copy in `index.html` is only an offline fallback. Keep each exercise and test `id` stable — the phone stores history by id. `link` is optional; leave it out unless you have a real http(s) URL.
+```json
+{ "title": "Right Shoulder Mobility",
+  "rules": ["No weights.", "Move slowly.", "Stop short of any pinch or loose, unstable feeling."],
+  "retestDays": 14,
+  "sections": [
+    { "id": "daily",
+      "title": "Daily",
+      "detail": "About 8 min. Both sides, with extra attention to the right.",
+      "exercises": [
+        { "id": "wall-slides",
+          "name": "Wall slides with lift-off",
+          "sets": 2, "reps": 10,
+          "focus": "Serratus",
+          "howto": "Two or three plain sentences: setup, movement, cue, and what to avoid." }
+      ] }
+  ],
+  "tests": [
+    { "id": "reach-up-back",
+      "name": "Reach up the back",
+      "unit": "in",
+      "howto": "How to measure, in two or three sentences.",
+      "gapHelp": "What a negative right-minus-left gap means." }
+  ] }
+```
+Dose line: `sets x reps`, or `sets x holdSec sec` when there is no `reps`, or `sets x reps, hold holdSec sec` when both are set. `perSide: true` tracks right and left separately (the set count is for each side; right is listed first). `side`: `"right"` or `"left"` when only one side is prescribed; omit it for both arms together. `focus` is an optional short label. `howto` is the on-screen how-to. Omit `link` or leave it empty to show no link.
+
+Tests are the right-vs-left checks. Each saved entry is a date plus right and left inches. The page shows the gap (right − left) and a small chart of that gap over time. Next retest is `retestDays` after that test's latest entry (default 14).

@@ -1,105 +1,105 @@
 {
-  "title": "Right Shoulder Mobility",
-  "rules": [
-    "No weights.",
-    "Move slowly.",
-    "Stop short of any pinch or loose, unstable feeling."
-  ],
-  "retestDays": 14,
-  "sections": [
+ "title": "Right Shoulder Mobility",
+ "rules": [
+  "No weights.",
+  "Move slowly.",
+  "Stop short of any pinch or loose, unstable feeling."
+ ],
+ "retestDays": 14,
+ "sections": [
+  {
+   "id": "daily",
+   "title": "Daily",
+   "detail": "About 8 min. Both sides, with extra attention to the right.",
+   "exercises": [
     {
-      "id": "daily",
-      "title": "Daily",
-      "detail": "About 8 min. Both sides, with extra attention to the right.",
-      "exercises": [
-        {
-          "id": "wall-slides",
-          "name": "Wall slides with lift-off",
-          "sets": 2,
-          "reps": 10,
-          "focus": "Serratus",
-          "howto": "Face the wall and put both forearms on it, elbows at about shoulder height. Push the wall away so your shoulder blades spread apart instead of pinching together. Slide your forearms up as high as you can without shrugging or arching, lift them off the wall for a beat at the top, then lower slowly. Keep your ribs down and your neck relaxed."
-        },
-        {
-          "id": "open-book",
-          "name": "Open book",
-          "sets": 2,
-          "reps": 8,
-          "perSide": true,
-          "focus": "Upper-back rotation",
-          "howto": "Lie on your side with knees bent and stacked, arms straight forward and palms together. Sweep the top arm open in a slow arc until it rests toward the floor behind you, then bring it back. Keep the knees together so the twist stays in the upper back, and don't pull the shoulder down to the floor."
-        },
-        {
-          "id": "doorway-pec",
-          "name": "Doorway pec stretch",
-          "sets": 2,
-          "holdSec": 30,
-          "perSide": true,
-          "howto": "Rest your forearm on a door frame with the elbow at shoulder height or just below it. Lean through gently until you feel a mild chest stretch, and hold. Don't hang your weight on the arm, and don't raise the elbow above the shoulder."
-        },
-        {
-          "id": "prone-ir-liftoff",
-          "name": "Prone internal-rotation lift-off",
-          "sets": 2,
-          "reps": 6,
-          "holdSec": 5,
-          "perSide": true,
-          "howto": "Lie face down and rest the back of one hand on your lower back, palm up. Set that shoulder blade back first and keep it there, then lift the hand off your back and hold about 5 seconds. Lower slowly. Don't twist your body or hike the shoulder toward your ear; stop if the front of the shoulder pinches. Over the weeks, start with the hand a little higher up your back as it allows."
-        },
-        {
-          "id": "sleeper-right",
-          "name": "Gentle sleeper stretch",
-          "sets": 2,
-          "holdSec": 30,
-          "howto": "Lie on one side with the bottom elbow out in front at shoulder height, bent about 90 degrees. Use your other hand to ease that forearm toward the floor until a mild stretch, and hold. Do both sides; be extra gentle on the right. Stop if anything pinches or the shoulder feels loose.",
-          "perSide": true
-        }
-      ]
+     "focus": "Serratus",
+     "id": "push-up-plus",
+     "name": "Incline push-up plus",
+     "sets": 2,
+     "reps": 10,
+     "howto": "Hands on a counter or bench, body in a straight plank, elbows locked the whole time. Let your chest sink a couple of inches so the shoulder blades pinch together, then push the counter away as far as you can so the blades spread around your ribs and your upper back rounds slightly. Hold that top push for 2 seconds, then lower slowly. You should feel it along the side of your ribs under the armpit. Too easy? Go lower: a bench, then hands on the floor from your knees. Video: https://www.youtube.com/watch?v=tu9DyLjSd4Y"
     },
     {
-      "id": "upper",
-      "title": "Upper-body days only",
-      "detail": "Add this on upper-body days.",
-      "exercises": [
-        {
-          "id": "handstand-hold",
-          "name": "Wall-facing handstand hold",
-          "sets": 3,
-          "holdSec": 20,
-          "focus": "Comfort height",
-          "howto": "Face a wall and walk your feet up only to a height that feels steady. Hold there and push the floor away so the shoulders stay active. Come down if a shoulder pinches or feels unstable, and don't add any weight."
-        }
-      ]
+     "id": "open-book",
+     "name": "Open book",
+     "sets": 2,
+     "reps": 8,
+     "perSide": true,
+     "focus": "Upper-back rotation",
+     "howto": "Lie on your side with knees bent and stacked, arms straight forward and palms together. Sweep the top arm open in a slow arc until it rests toward the floor behind you, then bring it back. Keep the knees together so the twist stays in the upper back, and don't pull the shoulder down to the floor."
+    },
+    {
+     "id": "doorway-pec",
+     "name": "Doorway pec stretch",
+     "sets": 2,
+     "holdSec": 30,
+     "perSide": true,
+     "howto": "Rest your forearm on a door frame with the elbow at shoulder height or just below it. Lean through gently until you feel a mild chest stretch, and hold. Don't hang your weight on the arm, and don't raise the elbow above the shoulder."
+    },
+    {
+     "id": "prone-ir-liftoff",
+     "name": "Prone internal-rotation lift-off",
+     "sets": 2,
+     "reps": 6,
+     "holdSec": 5,
+     "perSide": true,
+     "howto": "Lie face down and rest the back of one hand on your lower back, palm up. Set that shoulder blade back first and keep it there, then lift the hand off your back and hold about 5 seconds. Lower slowly. Don't twist your body or hike the shoulder toward your ear; stop if the front of the shoulder pinches. Over the weeks, start with the hand a little higher up your back as it allows."
+    },
+    {
+     "id": "sleeper-right",
+     "name": "Gentle sleeper stretch",
+     "sets": 2,
+     "holdSec": 30,
+     "howto": "Lie on one side with the bottom elbow out in front at shoulder height, bent about 90 degrees. Use your other hand to ease that forearm toward the floor until a mild stretch, and hold. Do both sides; be extra gentle on the right. Stop if anything pinches or the shoulder feels loose.",
+     "perSide": true
     }
-  ],
-  "tests": [
+   ]
+  },
+  {
+   "id": "upper",
+   "title": "Upper-body days only",
+   "detail": "Add this on upper-body days.",
+   "exercises": [
     {
-      "id": "reach-up-back",
-      "name": "Reach up the back",
-      "unit": "in",
-      "howto": "Stand tall and slide one thumb up your spine, like tucking in a shirt, without shrugging. Measure inches from the top of your waistband to the thumb tip, using the same landmark on both sides. A higher number means the thumb reached higher.",
-      "gapHelp": "A negative gap means the right thumb stayed lower than the left."
-    },
-    {
-      "id": "reach-behind-neck",
-      "name": "Reach behind the neck",
-      "unit": "in",
-      "howto": "Reach one hand behind your neck and down the upper back. Measure inches from the bony bump at the base of your neck to the longest fingertip. A higher number means the fingers reached farther down.",
-      "gapHelp": "A negative gap means the right fingertips stayed higher than the left."
-    },
-    {
-      "id": "lying-rotation",
-      "name": "Lying rotation (fall back)",
-      "unit": "in",
-      "howto": "Lie on your back, elbow out at shoulder height and bent 90 degrees, fingers starting toward the ceiling. Let the forearm fall back toward the floor by your ear and measure inches from the knuckles to the floor. Don't force it; a smaller number means the hand is closer to the floor.",
-      "gapHelp": "A negative gap means the right knuckles are closer to the floor than the left."
-    },
-    {
-      "id": "lying-rotation-forward",
-      "name": "Lying rotation (fall forward)",
-      "unit": "in",
-      "howto": "Same start: lie on your back, elbow out at shoulder height and bent 90 degrees, fingers toward the ceiling. Keep the shoulder blade flat on the floor and let the forearm fall forward toward your hips. Measure inches from the knuckles to the floor. Don't force it or let the front of the shoulder roll up; a smaller number means the hand is closer to the floor.",
-      "gapHelp": "A positive gap means the right knuckles stayed farther from the floor than the left."
+     "id": "handstand-hold",
+     "name": "Wall-facing handstand hold",
+     "sets": 3,
+     "holdSec": 20,
+     "focus": "Comfort height",
+     "howto": "Face a wall and walk your feet up only to a height that feels steady. Hold there and push the floor away so the shoulders stay active. Come down if a shoulder pinches or feels unstable, and don't add any weight."
     }
-  ]
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "id": "reach-up-back",
+   "name": "Reach up the back",
+   "unit": "in",
+   "howto": "Stand tall and slide one thumb up your spine, like tucking in a shirt, without shrugging. Measure inches from the top of your waistband to the thumb tip, using the same landmark on both sides. A higher number means the thumb reached higher.",
+   "gapHelp": "A negative gap means the right thumb stayed lower than the left."
+  },
+  {
+   "id": "reach-behind-neck",
+   "name": "Reach behind the neck",
+   "unit": "in",
+   "howto": "Reach one hand behind your neck and down the upper back. Measure inches from the bony bump at the base of your neck to the longest fingertip. A higher number means the fingers reached farther down.",
+   "gapHelp": "A negative gap means the right fingertips stayed higher than the left."
+  },
+  {
+   "id": "lying-rotation",
+   "name": "Lying rotation (fall back)",
+   "unit": "in",
+   "howto": "Lie on your back, elbow out at shoulder height and bent 90 degrees, fingers starting toward the ceiling. Let the forearm fall back toward the floor by your ear and measure inches from the knuckles to the floor. Don't force it; a smaller number means the hand is closer to the floor.",
+   "gapHelp": "A negative gap means the right knuckles are closer to the floor than the left."
+  },
+  {
+   "id": "lying-rotation-forward",
+   "name": "Lying rotation (fall forward)",
+   "unit": "in",
+   "howto": "Same start: lie on your back, elbow out at shoulder height and bent 90 degrees, fingers toward the ceiling. Keep the shoulder blade flat on the floor and let the forearm fall forward toward your hips. Measure inches from the knuckles to the floor. Don't force it or let the front of the shoulder roll up; a smaller number means the hand is closer to the floor.",
+   "gapHelp": "A positive gap means the right knuckles stayed farther from the floor than the left."
+  }
+ ]
 }

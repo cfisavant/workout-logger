@@ -1,98 +1,15 @@
 {
- "title": "Rio Hotel Full Body",
- "date": "2026-12-17",
- "unit": "kg",
- "notes": "Rio hotel session. Warm up with the shoulder routine and reach test. Abs first, pull-ups first. Cable weights are starting points: adjust after set 1 to about 2-3 RIR. Pairs: row + bench, face pull + curl. Rest 60-90 sec within a pair, about 2 min after. Rest-pause 10-15 sec when the burn hits.",
+ "title": "Full Body A",
+ "date": "2026-12-19",
+ "unit": "lb",
+ "notes": "Full body A. Warm up with the mobility routine, then pull-ups first, heavy squat (top set + 2 back-offs), row, then bench right after row. When the burn hits on row, bench, curls or face pulls, rest-pause 10-15 sec and finish the target reps. Main lifts finish RIR1-2.",
  "exercises": [
-  {
-   "name": "Kneeling Cable Crunch",
-   "weight": 25,
-   "sets": 3,
-   "repsBySet": [
-    15,
-    15,
-    15
-   ],
-   "rest": 75,
-   "last": "home 60 lb: 22/15/14",
-   "barbell": false
-  },
-  {
-   "name": "Pull-ups",
-   "weight": 0,
-   "sets": 3,
-   "repsBySet": [
-    13,
-    11,
-    10
-   ],
-   "rest": 150,
-   "last": "13/11/9 (Tue B)",
-   "note": "first lift, fresh",
-   "barbell": false
-  },
-  {
-   "name": "One-Arm DB Row",
-   "weight": 20,
-   "sets": 3,
-   "repsBySet": [
-    20,
-    20,
-    20
-   ],
-   "rest": 75,
-   "last": "home 55 lb: 16/13/12",
-   "barbell": false
-  },
-  {
-   "name": "DB Bench Press",
-   "weight": 20,
-   "sets": 3,
-   "repsBySet": [
-    18,
-    18,
-    18
-   ],
-   "rest": 120,
-   "last": "home 50 lb: 15/13/15",
-   "barbell": false
-  },
-  {
-   "name": "DB Goblet Squat",
-   "weight": 20,
-   "sets": 3,
-   "repsBySet": [
-    20,
-    20,
-    20
-   ],
-   "rest": 120,
-   "barbell": false
-  },
-  {
-   "name": "Face Pull",
-   "weight": 10,
-   "sets": 2,
-   "repsBySet": [
-    17,
-    17
-   ],
-   "rest": 60,
-   "last": "home 20 lb: 17/17",
-   "barbell": false
-  },
-  {
-   "name": "Hammer Curl",
-   "weight": 14,
-   "sets": 2,
-   "repsBySet": [
-    15,
-    15
-   ],
-   "rest": 90,
-   "last": "home 30 lb: 15/12",
-   "note": "12 kg if no 14",
-   "barbell": false
-  }
+  {"name": "Pull-ups", "weight": 0, "sets": 3, "repsBySet": [13, 11, 10], "rest": 150, "last": "13/11/9 (Tue B)", "note": "first lift, fresh", "barbell": false},
+  {"name": "Back Squat", "weight": 205, "sets": 1, "repsBySet": [9], "rest": 180, "last": "200x9 (RIR2)", "note": "heavy top set", "barbell": true},
+  {"name": "Back-off Squat", "weight": 180, "sets": 2, "repsBySet": [10, 10], "rest": 180, "last": "175: 10/10 (RIR2)", "note": "full 3 min rest", "barbell": true},
+  {"name": "One-Arm DB Row", "weight": 55, "sets": 3, "repsBySet": [16, 15, 12], "rest": 90, "last": "55s: 16/13/12", "note": "rest-pause to finish set 2", "barbell": false},
+  {"name": "DB Bench Press", "weight": 55, "sets": 3, "repsBySet": [12, 12, 12], "rest": 120, "last": "50s: 15/13/15", "note": "new weight, neutral grip; right after row; adjust to 2-3 RIR on set 1", "barbell": false},
+  {"name": "Face Pull", "weight": 20, "sets": 2, "repsBySet": [18, 18], "rest": 60, "last": "20: 17/17", "note": "1-2 sec squeeze", "barbell": false},
+  {"name": "DB Curl (Supinated)", "weight": 25, "sets": 2, "repsBySet": [15, 14], "rest": 60, "last": "Hammer 30s: 15/12", "note": "palms up; adjust to 2-3 RIR on set 1, rest-pause to finish set 2", "barbell": false}
  ]
 }

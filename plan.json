@@ -4,7 +4,7 @@
  "unit": "lb",
  "notes": "Full body B, 6 exercises. Warm up with the doorway pec stretch (gentle, elbow at or below shoulder height). Crunch first, then pull-ups, landmine press, RDL, split squats (right leg first), dips last. Main lifts finish RIR1-2.",
  "exercises": [
-  {"name": "Kneeling Cable Crunch", "weight": 65, "sets": 3, "repsBySet": [18, 16, 15], "rest": 60, "last": "60: 25/16/15", "note": "new weight; round the spine, hips still", "barbell": false},
+  {"name": "Cable Crunch", "weight": 65, "sets": 3, "repsBySet": [18, 16, 15], "rest": 60, "last": "60: 25/16/15", "note": "new weight; round the spine, hips still", "barbell": false},
   {"name": "Pull-ups", "weight": 0, "sets": 3, "repsBySet": [14, 12, 10], "rest": 150, "last": "14/11/10", "note": "fresh; chase 12 on set 2", "barbell": false},
   {"name": "Half-Kneeling 1-Arm Landmine Press (plates on sleeve)", "weight": 20, "sets": 3, "repsBySet": [10, 10, 10], "rest": 90, "note": "NEW, replaces DB OH press; each arm, right first; same-side knee down; press up and forward, no shrug; adjust load to 2-3 RIR on set 1", "barbell": false},
   {"name": "Romanian Deadlift", "weight": 180, "sets": 3, "repsBySet": [10, 10, 10], "rest": 150, "last": "175: 10/10/10", "note": "hips back, bar close", "barbell": true},

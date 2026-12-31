@@ -1,16 +1,14 @@
 {
- "title": "Full Body A",
- "date": "2026-12-27",
+ "title": "Full Body B",
+ "date": "2027-01-02",
  "unit": "lb",
- "notes": "Full body A. Warm up with the doorway pec stretch, then pull-ups first, heavy squat (top set + 2 back-offs), row before bench, face pull before dips, and 4-sec lower curls to finish. Main lifts finish RIR1-2.",
+ "notes": "Full body B, 6 exercises. Warm up with the doorway pec stretch (gentle, elbow at or below shoulder height). Crunch first, then pull-ups, landmine press, RDL, split squats (right leg first), dips last. Main lifts finish RIR1-2.",
  "exercises": [
-  {"name": "Pull-ups", "weight": 0, "sets": 3, "repsBySet": [14, 12, 10], "rest": 150, "last": "14/11/10 (Thu B PR)", "note": "first lift, fresh", "barbell": false},
-  {"name": "Back Squat", "weight": 205, "sets": 1, "repsBySet": [9], "rest": 180, "last": "205x7 (RIR5)", "note": "heavy top set; wider/thumbless grip, straight wrists", "barbell": true},
-  {"name": "Back-off Squat", "weight": 185, "sets": 2, "repsBySet": [10, 10], "rest": 180, "last": "180: 10/10 (RIR2)", "note": "new weight; full 3 min rest", "barbell": true},
-  {"name": "One-Arm DB Row", "weight": 55, "sets": 3, "repsBySet": [16, 16, 15], "rest": 90, "last": "55s: 16/16/15 (RP)", "note": "aim for cleaner sets 2-3", "barbell": false},
-  {"name": "DB Bench Press", "weight": 55, "sets": 3, "repsBySet": [12, 11, 11], "rest": 120, "last": "55s: 12/10/10 (RIR2)", "note": "neutral grip; right after row", "barbell": false},
-  {"name": "Face Pull", "weight": 20, "sets": 2, "repsBySet": [18, 18], "rest": 60, "last": "20: 18/13 (RP)", "note": "1-2 sec squeeze; right before dips", "barbell": false},
-  {"name": "Parallel Bar Dips", "weight": 0, "sets": 2, "repsBySet": [5, 5], "rest": 120, "note": "intro sets; 3-sec lower to mild stretch only, press shoulders down at top; use light band or foot assist if needed", "barbell": false},
-  {"name": "DB Curl (Supinated, 4-sec lower)", "weight": 25, "sets": 2, "repsBySet": [10, 10], "rest": 60, "last": "25s: 13/14 (normal tempo)", "note": "palms up, strict 4-sec lower; drop to 20s if needed for 2-3 RIR", "barbell": false}
+  {"name": "Kneeling Cable Crunch", "weight": 65, "sets": 3, "repsBySet": [18, 16, 15], "rest": 60, "last": "60: 25/16/15", "note": "new weight; round the spine, hips still", "barbell": false},
+  {"name": "Pull-ups", "weight": 0, "sets": 3, "repsBySet": [14, 12, 10], "rest": 150, "last": "14/11/10", "note": "fresh; chase 12 on set 2", "barbell": false},
+  {"name": "Half-Kneeling 1-Arm Landmine Press (plates on sleeve)", "weight": 20, "sets": 3, "repsBySet": [10, 10, 10], "rest": 90, "note": "NEW, replaces DB OH press; each arm, right first; same-side knee down; press up and forward, no shrug; adjust load to 2-3 RIR on set 1", "barbell": false},
+  {"name": "Romanian Deadlift", "weight": 180, "sets": 3, "repsBySet": [10, 10, 10], "rest": 150, "last": "175: 10/10/10", "note": "hips back, bar close", "barbell": true},
+  {"name": "DB Split Squat", "weight": 25, "sets": 2, "repsBySet": [20, 20], "rest": 90, "last": "22.5s: 20/20", "note": "right leg first; +2.5 lb", "barbell": false},
+  {"name": "Parallel Bar Dips", "weight": 0, "sets": 2, "repsBySet": [5, 5], "rest": 120, "last": "BW: 5/5 (intro)", "note": "replaces pushdowns; 3-sec lower to mild stretch only, shoulders down; stop if shoulder feels loose", "barbell": false}
  ]
 }

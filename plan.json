@@ -2,13 +2,88 @@
  "title": "Full Body B",
  "date": "2027-01-02",
  "unit": "lb",
- "notes": "Full body B, 6 exercises. Warm up with the doorway pec stretch (gentle, elbow at or below shoulder height). Crunch first, then pull-ups, landmine press, RDL, split squats (right leg first), dips last. Main lifts finish RIR1-2.",
+ "notes": "Full body B, 6 exercises. Shoulder-cautious day. Warm up: doorway pec stretch (gentle), then prone T + W lifts, bodyweight, 2 rounds x 8-10 with 1-2 sec holds. Crunch, pull-ups, landmine press, RDL, split squats (right leg first), pushdowns. Dips paused this week. Main lifts finish RIR1-2.",
  "exercises": [
-  {"name": "Cable Crunch", "weight": 65, "sets": 3, "repsBySet": [18, 16, 15], "rest": 60, "last": "60: 25/16/15", "note": "new weight; round the spine, hips still", "barbell": false},
-  {"name": "Pull-ups", "weight": 0, "sets": 3, "repsBySet": [14, 12, 10], "rest": 150, "last": "14/11/10", "note": "fresh; chase 12 on set 2", "barbell": false},
-  {"name": "Half-Kneeling 1-Arm Landmine Press (plates on sleeve)", "weight": 20, "sets": 3, "repsBySet": [10, 10, 10], "rest": 90, "note": "NEW, replaces DB OH press; each arm, right first; same-side knee down; press up and forward, no shrug; adjust load to 2-3 RIR on set 1", "barbell": false},
-  {"name": "Romanian Deadlift", "weight": 180, "sets": 3, "repsBySet": [10, 10, 10], "rest": 150, "last": "175: 10/10/10", "note": "hips back, bar close", "barbell": true},
-  {"name": "DB Split Squat", "weight": 25, "sets": 2, "repsBySet": [20, 20], "rest": 90, "last": "22.5s: 20/20", "note": "right leg first; +2.5 lb", "barbell": false},
-  {"name": "Parallel Bar Dips", "weight": 0, "sets": 2, "repsBySet": [5, 5], "rest": 120, "last": "BW: 5/5 (intro)", "note": "replaces pushdowns; 3-sec lower to mild stretch only, shoulders down; stop if shoulder feels loose", "barbell": false}
+  {
+   "name": "Cable Crunch",
+   "weight": 65,
+   "sets": 3,
+   "repsBySet": [
+    18,
+    16,
+    15
+   ],
+   "rest": 60,
+   "last": "60: 25/16/15",
+   "note": "new weight; round the spine, hips still",
+   "barbell": false
+  },
+  {
+   "name": "Pull-ups",
+   "weight": 0,
+   "sets": 3,
+   "repsBySet": [
+    14,
+    12,
+    10
+   ],
+   "rest": 150,
+   "last": "14/11/10",
+   "note": "fresh; chase 12 on set 2",
+   "barbell": false
+  },
+  {
+   "name": "Half-Kneeling 1-Arm Landmine Press (plates on sleeve)",
+   "weight": 20,
+   "sets": 3,
+   "repsBySet": [
+    10,
+    10,
+    10
+   ],
+   "rest": 90,
+   "note": "NEW; each arm, right first; same-side knee down; press up and forward, no shrug. If the shoulder feels shaky, drop to 10 lb and stop at 2-3 RIR",
+   "barbell": false
+  },
+  {
+   "name": "Romanian Deadlift",
+   "weight": 180,
+   "sets": 3,
+   "repsBySet": [
+    10,
+    10,
+    10
+   ],
+   "rest": 150,
+   "last": "175: 10/10/10",
+   "note": "hips back, bar close",
+   "barbell": true
+  },
+  {
+   "name": "DB Split Squat",
+   "weight": 25,
+   "sets": 2,
+   "repsBySet": [
+    20,
+    20
+   ],
+   "rest": 90,
+   "last": "22.5s: 20/20",
+   "note": "right leg first; +2.5 lb",
+   "barbell": false
+  },
+  {
+   "name": "Triceps Pushdown",
+   "weight": 35,
+   "sets": 2,
+   "repsBySet": [
+    16,
+    15
+   ],
+   "rest": 75,
+   "last": "35: 15/15",
+   "note": "replaces dips this week; elbows pinned",
+   "barbell": false
+  }
  ]
 }
